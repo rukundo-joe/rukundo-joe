@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="156" viewBox="0 0 420 156" fill="none" role="img" aria-label="AXK Network">
+  <style>
+    .sans { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+  </style>
+  <rect x="0.5" y="0.5" width="413" height="155" rx="14" fill="#121816" stroke="#222E28"/>
+
+  <!-- Header row -->
+  <text x="22" y="29" class="mono" font-size="9.5" font-weight="600" letter-spacing="1.3" fill="#5B6D64">01 · CO-FOUNDER / CTO</text>
+  <rect x="316" y="15" width="76" height="20" rx="10" fill="#142921"/>
+  <text x="354" y="28.5" text-anchor="middle" class="mono" font-size="9" font-weight="600" letter-spacing="0.8" fill="#3DD696">ACTIVE</text>
+
+  <!-- Title -->
+  <text x="22" y="62" class="sans" font-size="19" font-weight="700" letter-spacing="-0.4" fill="#F0F6FC">AXK Network</text>
+
+  <!-- Description -->
+  <text x="22" y="88" class="sans" font-size="12.5" font-weight="400" fill="#8F9F96">Programmable trust and verification layer</text>
+  <text x="22" y="106" class="sans" font-size="12.5" font-weight="400" fill="#8F9F96">for global commodity trade and finance.</text>
+
+  <!-- Footer -->
+  <line x1="22" y1="122" x2="392" y2="122" stroke="#222E28" stroke-width="1"/>
+  <text x="22" y="141" class="mono" font-size="10" font-weight="500" fill="#5B6D64">Frappe · Rust · XRPL · AI</text>
+  <text x="392" y="141" text-anchor="end" class="mono" font-size="10" font-weight="600" fill="#2CBF82">axk.org ↗</text>
+</svg>

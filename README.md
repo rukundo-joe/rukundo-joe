@@ -1,81 +1,37 @@
-# Joseph BIZIMUNGU Rukundo
+<div align="center">
 
-CTO & Co-Founder — [building at Afrikabal](https://afrikabal.org)  
-Full Stack Engineer · AI Systems Developer · Infrastructure Architect  
-Based in Kigali, Rwanda
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+  <img alt="Joseph B. Rukundo, Co-Founder and CTO, AXK Network" src="./assets/hero-dark.svg" width="100%" />
+</picture>
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-systems-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/header-systems-light.svg" />
+  <img alt="02 / Active Systems" src="./assets/header-systems-dark.svg" width="100%" />
+</picture>
 
-I design and build software systems that scale with clarity and operate with intent.
+<p><a href="https://axk.org" target="_blank" rel="noopener noreferrer"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-axk-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-axk-light.svg" /><img alt="AXK Network" src="./assets/card-axk-dark.svg" width="49.9%" /></picture></a><a href="https://spiderbit.rw" target="_blank" rel="noopener noreferrer"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-ebuzima-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-ebuzima-light.svg" /><img alt="eBuzima EMR" src="./assets/card-ebuzima-dark.svg" width="49.9%" /></picture></a></p>
 
-My expertise spans full stack development, AI/ML applications, decentralized infrastructure, and DevOps automation. I focus on clean architecture, reproducible environments, and codebases that are both human-readable and production-hardened.
+<p><a href="https://nabuh.com" target="_blank" rel="noopener noreferrer"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-nabuh-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-nabuh-light.svg" /><img alt="Nabuh" src="./assets/card-nabuh-dark.svg" width="49.9%" /></picture></a><a href="https://github.com/rukundo-joe/axk-open-source-capstone" target="_blank" rel="noopener noreferrer"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-capstone-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-capstone-light.svg" /><img alt="Trade Verification Core" src="./assets/card-capstone-dark.svg" width="49.9%" /></picture></a></p>
 
-I've also contributed to high-impact platforms with [engineering team at Spiderbit](https://spiderbit.rw), crafting solutions across finance, health, and digital operations.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg" />
+  <img alt="03 / Engineering Stack" src="./assets/stack-dark.svg" width="100%" />
+</picture>
 
----
+<br /><br />
 
-## Technical Domains
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/telemetry-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/telemetry-light.svg" />
+  <img alt="04 / Commit Velocity" src="./assets/telemetry-dark.svg" width="100%" />
+</picture>
 
-### Systems Architecture  
-Scalable service layers, modular monoliths, clean APIs, distributed event flows.  
-Resilience and observability built into every layer.
+<br /><br />
 
-### Full Stack Development  
-Modern frontends with React, TypeScript, and Next.js. Backend services in Node.js, NestJS, Go, and Python. Mobile interfaces using React Native and Flutter.
+<p><a href="https://axk.org" target="_blank" rel="noopener noreferrer"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-axk-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/link-axk-light.svg" /><img alt="axk.org" src="./assets/link-axk-dark.svg" width="24.9%" /></picture></a><a href="https://www.linkedin.com/in/joseph-bizimungu-rukundo-b2266923b" target="_blank" rel="noopener noreferrer"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-linkedin-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/link-linkedin-light.svg" /><img alt="LinkedIn" src="./assets/link-linkedin-dark.svg" width="24.9%" /></picture></a><a href="https://x.com/ruk_iam18" target="_blank" rel="noopener noreferrer"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-x-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/link-x-light.svg" /><img alt="X @ruk_iam18" src="./assets/link-x-dark.svg" width="24.9%" /></picture></a><a href="mailto:dev@axk.org"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/link-email-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/link-email-light.svg" /><img alt="dev@axk.org" src="./assets/link-email-dark.svg" width="24.9%" /></picture></a></p>
 
-### Artificial Intelligence  
-Designing intelligent systems powered by LLMs, embedding models, and custom pipelines.  
-Specializing in RAG, multilingual NLP, and low-latency vector search.
-
-### Blockchain Engineering  
-Smart contracts (Solidity, ink!), decentralized identity, cross-chain communication, and on/off-chain data bridges. IPFS integration and tokenized asset flows.
-
-### Infrastructure & Automation  
-CI/CD with Docker and GitHub Actions. IaC with Terraform.  
-Layered reverse proxies (NGINX, Traefik), full-stack monitoring (Prometheus, Grafana, Loki), and modular cloud-native environments.
-
----
-
-## Toolchain
-
-**Frontend**  
-React · Next.js · Vue · TypeScript · TailwindCSS
-
-**Backend**  
-Node.js · NestJS · Go · Python (FastAPI, Django) · Express
-
-**Mobile**  
-React Native · Expo · Flutter
-
-**Blockchain**  
-Solidity · Hardhat · ink! · Cardano · IPFS · WAGMI · Ethers.js
-
-**AI/ML**  
-LangChain · HuggingFace Transformers · PyTorch · Whisper · Faiss · Weaviate · OpenAI · Scikit-learn
-
-**Infrastructure**  
-Docker · NGINX · GitHub Actions · Terraform · Traefik · Prometheus · Grafana · Loki
-
-**Databases & Caching**  
-PostgreSQL · MongoDB · Redis · MariaDB
-
----
-
-## Areas I’m Deepening
-
-- Agentic workflows with LLMs and real-time vector memory  
-- Multi-network blockchain integrations and ZK-auth  
-- AI-native user experiences in emerging markets  
-- DevOps patterns for high-throughput, multi-tenant systems  
-- Data architecture for multilingual semantic retrieval
-
----
-
-## Let’s Connect
-
-Find me on [GitHub](https://github.com/rukundo-joe)  
-Reach out via [LinkedIn](https://www.linkedin.com/in/joseph-bizimungu-rukundo-b2266923b)
-
----
-
-*I write systems with discipline, build infrastructure with foresight, and design intelligence into the tools we use.*
+</div>
