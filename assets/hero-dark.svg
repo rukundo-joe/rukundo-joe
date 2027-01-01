@@ -91,7 +91,7 @@
   <!-- Right stat panel -->
   <rect x="612" y="76" width="192" height="148" rx="12" fill="#161E1B" stroke="#222E28"/>
   <text x="630" y="101" class="mono" font-size="9.5" font-weight="600" letter-spacing="1.4" fill="#5B6D64">12M OUTPUT</text>
-  <text x="630" y="142" class="sans" font-size="34" font-weight="700" letter-spacing="-1.2" fill="#F0F6FC">18,271</text>
+  <text x="630" y="142" class="sans" font-size="34" font-weight="700" letter-spacing="-1.2" fill="#F0F6FC">18,277</text>
   <text x="630" y="162" class="sans" font-size="12" font-weight="500" fill="#8F9F96">GitHub contributions</text>
   <line x1="630" y1="178" x2="786" y2="178" stroke="#222E28" stroke-width="1"/>
   <text x="630" y="200" class="mono" font-size="10" font-weight="600" fill="#2CBF82">52/52 WKS ACTIVE</text>
